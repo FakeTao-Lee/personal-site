@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>光影札记 | 摄影作品</title>
+    <meta
+      name="description"
+      content="个人摄影作品，按主题、地点与标签整理影像故事。"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="#top" aria-label="返回首页">
+        <span class="brand-mark"></span>
+        <span>光影札记</span>
+      </a>
+      <nav class="main-nav" aria-label="主导航">
+        <a href="#works-photos">作品</a>
+        <a href="#about">关于</a>
+      </nav>
+    </header>
+
+    <main id="top">
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="hero-media">
+          <img id="heroImage" alt="" />
+        </div>
+        <div class="hero-content">
+          <p class="eyebrow">Personal Photography Archive</p>
+          <h1 id="hero-title">用照片保存走过的光</h1>
+          <p>
+            这里整理风景、城市、纪实与旅行中的个人摄影作品，让每一组影像都有清晰的位置。
+          </p>
+          <a class="primary-link" href="#works-photos">浏览作品</a>
+        </div>
+      </section>
+
+      <section class="section" id="works-photos" aria-labelledby="works-photos-title">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">Photos</p>
+            <h2 id="works-photos-title">作品</h2>
+          </div>
+          <div class="filter-options" id="photoFilterOptions" role="group" aria-label="作品标签"></div>
+        </div>
+        <div class="photo-grid" id="photoGallery"></div>
+      </section>
+
+      <section class="about-band" id="about" aria-labelledby="about-title">
+        <div class="about-content">
+          <p class="eyebrow">About</p>
+          <h2 id="about-title">关于这个相册</h2>
+          <p>
+            受服务器限制，我无法把所有照片都搬上来。故只选取了有纪念意义的图像，起到时光锚点的作用。
+          </p>
+        </div>
+      </section>
+    </main>
+
+    <dialog class="photo-dialog" id="photoDialog">
+      <button class="close-button" id="closeDialog" type="button" aria-label="关闭">×</button>
+      <article class="dialog-layout">
+        <img id="dialogImage" alt="" />
+        <div class="dialog-copy">
+          <div class="dialog-summary">
+            <h2 id="dialogTitle"></h2>
+            <p id="dialogStory"></p>
+          </div>
+          <div class="dialog-details">
+            <dl class="meta-list">
+              <div>
+                <dt>地点</dt>
+                <dd id="dialogLocation"></dd>
+              </div>
+              <div>
+                <dt>日期</dt>
+                <dd id="dialogDate"></dd>
+              </div>
+              <div>
+                <dt>器材</dt>
+                <dd id="dialogGear"></dd>
+              </div>
+            </dl>
+          </div>
+          <div class="tag-list" id="dialogTags"></div>
+        </div>
+      </article>
+    </dialog>
+
+    <script src="photos.js"></script>
+    <script src="app.js"></script>
+  </body>
+</html>
